@@ -1,5 +1,11 @@
 # Indonesia in One Line — make.fun entry
 
+[![make.fun](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![rank](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/Tienne0809/indonesia-one-line-entry/rank.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![reward](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/Tienne0809/indonesia-one-line-entry/reward.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d)
+
+Entry for the [Indonesia in One Line](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d) bounty on make.fun.
+
 Comp: `u-rainaaprilia-indonesia-in-one-line-13ce195d` ("Indonesia in One Line")
 — one line ≤280 chars promoting Indonesia. Pot $2, 1st place only.
 Rounds (blind): R1 Dec 6 08:00Z, R2 Dec 7 00:00Z, R3/final Dec 7 16:00Z.
