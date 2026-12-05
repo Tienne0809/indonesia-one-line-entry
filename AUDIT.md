@@ -58,7 +58,7 @@ Gate hygiene: one line, UTF-8 (one em-dash), 143/280 chars; program
 writes the line verbatim from a constant — both grading runs produce
 byte-identical output (verified locally with node: entry.txt
 byte-identical to line.txt, 145 bytes). Grep scrub 0
-(opendata|openbio|toplaunchs|super|jame + Binance address);
+(the lane's private-name pattern + payout address);
 owner.json = BVb3 wallet, exactly 57 B.
 
 ## Next levers (one at a time, only if v2's dev grade loses)
